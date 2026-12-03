@@ -14,7 +14,7 @@ Parts
 
 * `Polyimide tubes to make guide tube arrays <https://open-ephys.org/drive-implant/guide-tube-array-tubes>`_
 * `16 x Custom drive screws (reusable) <https://open-ephys.org/drive-implant/drive-screwdriver-6se4e>`_
-* `Electrode interface boards (EIBs, reusable) <https://open-ephys.org/drive-implant/64-channel-eib-lyfw2>`_
+* `Electrode interface boards (EIBs, reusable) <https://open-ephys.org/drive-implant>`_
 * `Gold pins <https://open-ephys.org/drive-implant/eib-accessories>`_
 
 Tools
