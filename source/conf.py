@@ -82,7 +82,7 @@ todo_include_todos = True
 html_theme = "pydata_sphinx_theme"
 html_logo = "_static/images/oe_logo_name.svg"
 html_scaled_image_link = True
-
+html_title = project
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
@@ -90,6 +90,11 @@ html_scaled_image_link = True
 html_static_path = ["_static"]
 
 html_style = "_static/theme_overrides.css"
+
+html_sidebars = {
+    'index': ['search-field.html'],
+    "**": ["sidebar-nav-bs.html"]
+}
 
 # Custom sidebar templates, must be a dictionary that maps document names
 # to template names.
@@ -177,21 +182,36 @@ epub_exclude_files = ["search.html"]
 # Theme options are theme-specific and customize the look and feel of a theme
 # further.  For a list of options available for each theme, see the
 # documentation.
-# documentation.
 html_theme_options = {
-    'external_links': [{'name': 'Open Ephys', 'url': 'https://open-ephys.org'},],
-    'navigation_with_keys': True,
     'use_edit_page_button': True,
-    'show_toc_level': 1,
+    "navigation_with_keys": True,
+    "navbar_end": ["navbar-icon-links"],
+    "navbar_align": "content",
+    "footer_start": ["copyright"],
+    "external_links": [{"name": "Purchase", "url": "https://open-ephys.org/drive-implant"},],
     'icon_links': [
         dict(name='GitHub',
-             url='https://github.com/open-ephys/twister3docs',
+             url='https://github.com/open-ephys/shuttle-drive',
              icon='fab fa-github'),
         dict(name='Twitter',
              url='https://twitter.com/openephys',
-             icon='fab fa-twitter')
+             icon='fab fa-twitter'),
+        dict(name='Discord',
+             url='https://discord.gg/WXAx2URNQU',
+             icon='fab fa-discord')
     ],
-    'footer_items': ['copyright', 'sphinx-version'],
+    #'canonical_url': '',
+    #'analytics_id': '',
+    #'logo_only': False,
+    #
+    #'prev_next_buttons_location': 'bottom',
+    #'style_external_links': False,
+    # Toc options
+    #'collapse_navigation': False,
+    #'sticky_navigation': True,
+    #    'navigation_depth': 4,
+    #'includehidden': True,
+    #'titles_only': False
 }
 
 html_favicon = "_static/images/favicon.png"
@@ -199,9 +219,10 @@ html_favicon = "_static/images/favicon.png"
 html_context = {
     "github_user": "open-ephys",
     "github_repo": "shuttledrive-docs",
-    "github_version": "master",
+    "github_version": "main",
     "doc_path": "source",
     "css_files": ["_static/theme_overrides.css",],
+    'default_mode': 'light'
 }
 
 # Option for linkcheck
